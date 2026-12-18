@@ -1,1 +1,0 @@
-alert("Estos son los apuntes que he tomado en mi proceso de estudio, \n¡Espero que te gusten!");
